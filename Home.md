@@ -11,7 +11,7 @@ The following are the steps that need to be followed to create web services usin
 * In eclipse, run the SocialNetworkApplication.java as Java Application and wait for the application to start.
 * Once the application is started, visit the [h2 DB Console](http://localhost:8080/h2-console/login.do) to see if the sample data is populated or not.
 ` jdbc:h2:mem:testdb` 
-![config](https://ibb.co/f4s4qo)
+![config](https://s31.postimg.cc/q75vzdw2j/Untitled.png)
 * Create a repository like the one below that will talk to the database and will provide the methods to interact with the database.
 `@Repository
 public interface PostRepository extends JpaRepository<Post, Long>{
