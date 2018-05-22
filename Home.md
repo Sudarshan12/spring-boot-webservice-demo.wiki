@@ -30,7 +30,8 @@ public interface PostRepository extends JpaRepository<Post, Long>{
 		</dependency>
 `
 5. Create a Swagger Config class to provide configure the Swagger api documentation
-`@Configuration
+`
+@Configuration
 @EnableSwagger2
 public class SwaggerConfig {
 	public static final Contact DEFAULT_CONTACT = new Contact(
@@ -51,7 +52,8 @@ public class SwaggerConfig {
 				.produces(DEFAULT_PRODUCES_AND_CONSUMES)
 				.consumes(DEFAULT_PRODUCES_AND_CONSUMES);
 	}
-}`
+}
+`
 
 6. Now head to the [Swagger UI](http://localhost:8080/swagger-ui.html) to see the documentation.
 
